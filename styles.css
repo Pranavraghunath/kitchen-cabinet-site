@@ -1,17 +1,17 @@
-/* ==== Design Tokens (Nadan Kerala Style) ==== */
+/* ==== Design Tokens (Tropical Green Style) ==== */
 :root {
-  /* Warm Terracotta (Clay Pot color) and Banana Leaf Green / Gold theme */
-  --clr-primary: hsl(20, 65%, 42%);      /* Terracotta Clay */
-  --clr-primary-hover: hsl(20, 70%, 35%);
-  --clr-secondary: hsl(125, 38%, 28%);   /* Banana Leaf Green */
-  --clr-accent: hsl(43, 85%, 52%);       /* Nilavilakku Brass/Gold */
-  --clr-bg: hsl(38, 40%, 96%);           /* Off-white warm rice/cream */
-  --clr-bg-alt: hsl(38, 30%, 91%);
-  --clr-text: hsl(24, 25%, 15%);         /* Warm dark brown/black */
+  /* Tropical Green Theme — Deep Forest + Lime + Cream */
+  --clr-primary: hsl(142, 60%, 28%);      /* Deep Forest Green */
+  --clr-primary-hover: hsl(142, 65%, 22%);
+  --clr-secondary: hsl(155, 55%, 20%);    /* Dark Jungle Green */
+  --clr-accent: hsl(82, 75%, 45%);        /* Bright Lime Green */
+  --clr-bg: hsl(120, 20%, 96%);           /* Very light mint-white */
+  --clr-bg-alt: hsl(130, 25%, 90%);       /* Soft sage green */
+  --clr-text: hsl(150, 30%, 10%);         /* Deep forest dark */
   --clr-text-light: hsl(0, 0%, 100%);
-  --clr-muted: hsl(24, 15%, 45%);
+  --clr-muted: hsl(140, 15%, 40%);
   --radius: .8rem;
-  --shadow: 0 10px 30px rgba(188, 93, 41, 0.08);
+  --shadow: 0 10px 30px rgba(30, 100, 50, 0.10);
   --font-base: 'Manjari', 'Inter', system-ui, sans-serif;
 }
 
@@ -40,7 +40,7 @@ body {
   justify-content: space-between; 
   align-items: center;
   padding: 1.2rem 2rem; 
-  background: rgba(43, 78, 46, 0.95); /* Semi-transparent Green leaf background */
+  background: rgba(10, 60, 30, 0.97); /* Deep tropical forest green */
   backdrop-filter: blur(10px);
   position: sticky;
   top: 0;
@@ -96,7 +96,7 @@ body {
   max-width: 900px;
   color: var(--clr-text-light); 
   padding: 3rem 1.5rem;
-  background: rgba(20, 10, 5, 0.6); /* Warm dark shadow box for legibility */
+  background: rgba(5, 30, 15, 0.65); /* Deep green shadow box for legibility */
   border-radius: var(--radius);
   backdrop-filter: blur(4px);
   border: 1px solid rgba(255, 255, 255, 0.1);
@@ -131,7 +131,7 @@ body {
 .primary-btn:hover {
   background: var(--clr-primary-hover);
   transform: translateY(-2px);
-  box-shadow: 0 8px 20px rgba(188, 93, 41, 0.3);
+  box-shadow: 0 8px 20px rgba(30, 120, 60, 0.35);
 }
 
 /* ==== Section Styles ==== */
@@ -180,12 +180,12 @@ body {
   box-shadow: var(--shadow); 
   padding: 2.5rem 2rem;
   transition: transform 0.3s, box-shadow 0.3s;
-  border: 1px solid rgba(188, 93, 41, 0.1);
+  border: 1px solid rgba(30, 120, 60, 0.12);
   text-align: center;
 }
 .feature-card:hover { 
   transform: translateY(-6px); 
-  box-shadow: 0 15px 35px rgba(188, 93, 41, 0.15);
+  box-shadow: 0 15px 35px rgba(30, 120, 60, 0.18);
 }
 .feature-icon {
   font-size: 3rem;
@@ -264,7 +264,7 @@ body {
   padding: 2.5rem;
   border-radius: var(--radius);
   box-shadow: var(--shadow);
-  border: 1px solid rgba(188, 93, 41, 0.15);
+  border: 1px solid rgba(30, 120, 60, 0.15);
 }
 .input-group { display: flex; flex-direction: column; text-align: left; }
 .input-group label { margin-bottom: .5rem; font-weight: 600; color: var(--clr-secondary); }
